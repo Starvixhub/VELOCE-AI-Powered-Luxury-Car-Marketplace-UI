@@ -135,8 +135,8 @@ The project can also be deployed using GitHub Pages.
 
 ## 🌐 Live Demo
 
-- 🌐 **GitHub Pages:** [Explore VELOCE Live Demo](https://starvixhub.github.io/VELOCE-AI-Powered-Luxury-Car-Marketplace-UI/)
-- 🎨 **CodePen:** [View VELOCE on CodePen](https://codepen.io/editor/sinarezaei/pen/01a278b7-f198-7307-be52-b21681b0820d)
+- 🌐 [GitHub Pages](https://starvixhub.github.io/VELOCE-AI-Powered-Luxury-Car-Marketplace-UI/)
+- 🎨 [CodePen](https://codepen.io/editor/sinarezaei/pen/01a278b7-f198-7307-be52-b21681b0820d)
 
 ## 📄 License
 
