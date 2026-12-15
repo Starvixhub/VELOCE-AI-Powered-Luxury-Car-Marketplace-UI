@@ -1,0 +1,263 @@
+
+/* ==========================================
+   VELOCE - GLOBAL STYLES
+========================================== */
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* GLASSMORPHIC */
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-card-dark {
+  background: rgba(10, 25, 20, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* BACKGROUND GRID */
+
+.dribbble-grid {
+  background-image:
+    radial-gradient(
+      rgba(16, 185, 129, 0.12) 1px,
+      transparent 1px
+    );
+  background-size: 32px 32px;
+}
+
+/* PHONE SHADOW */
+
+.phone-shadow {
+  box-shadow:
+    0 25px 60px -15px rgba(0, 0, 0, 0.7),
+    0 0 35px 5px rgba(16, 185, 129, 0.15);
+}
+
+/* SLIDER SHADOW */
+
+.slider-thumb-shadow {
+  box-shadow: 0 4px 15px rgba(204, 255, 0, 0.5);
+}
+
+/* SCREEN FILTER BUTTONS */
+
+.filter-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.filter-btn:hover {
+  color: white;
+}
+
+.filter-btn.active {
+  background: #10b981;
+  color: #090d16;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+/* PHONE HOVER */
+
+#wrapper-screen1 > div,
+#wrapper-screen2 > div,
+#wrapper-screen3 > div {
+  transition:
+    transform 0.5s ease,
+    opacity 0.4s ease;
+}
+
+/* ==========================================
+   VELOCE PREMIUM FOOTER
+========================================== */
+
+.veloce-footer {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 1380px;
+  margin: 48px auto 0;
+  padding: 22px 24px;
+
+  border-top: 1px solid rgba(16, 185, 129, 0.18);
+
+  background: rgba(7, 11, 18, 0.45);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  font-family: 'Outfit', 'Inter', sans-serif;
+}
+
+.veloce-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+/* COPYRIGHT */
+
+.footer-copyright {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #64748b;
+
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.copyright-icon {
+  color: #10b981;
+  font-size: 15px;
+}
+
+/* CREATOR CREDIT */
+
+.footer-credit {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.credit-label {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.footer-author {
+  color: #34d399;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* BRAND LINKS */
+
+.footer-brands {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.footer-brands a {
+  position: relative;
+
+  color: #94a3b8;
+  text-decoration: none;
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+
+  transition:
+    color 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.footer-brands a:hover {
+  color: #ccff00;
+}
+
+.footer-divider {
+  color: #10b981;
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+/* FOOTER HOVER LINE */
+
+.footer-brands a::after {
+  content: '';
+  position: absolute;
+
+  left: 0;
+  bottom: -5px;
+
+  width: 0;
+  height: 1px;
+
+  background: #ccff00;
+
+  transition: width 0.25s ease;
+}
+
+.footer-brands a:hover::after {
+  width: 100%;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 1024px) {
+
+  .veloce-footer-inner {
+    justify-content: center;
+    column-gap: 30px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .veloce-footer {
+    margin-top: 36px;
+    padding: 26px 12px;
+  }
+
+  .veloce-footer-inner {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 17px;
+  }
+
+  .footer-copyright,
+  .footer-credit,
+  .footer-brands {
+    justify-content: center;
+  }
+
+}
+
+@media (max-width: 380px) {
+
+  .footer-credit {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .footer-copyright {
+    font-size: 9px;
+  }
+
+  .footer-brands a {
+    font-size: 9px;
+  }
+
+}
